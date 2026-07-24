@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%A9%BA%3C/text%3E%3C/svg%3E">
+<title>ニノ切山本クリニック HP SEO修正指示書</title>
+<style>
+  :root {
+    --bg: #FBF7F1;
+    --surface: #FFFFFF;
+    --surface-2: #FBF3EA;
+    --ink: #2B2622;
+    --ink-soft: #6A625A;
+    --line: #EADFD1;
+    --accent: #E0863F;      /* clinic orange */
+    --accent-soft: #FBEEE0;
+    --green: #6FA84B;       /* clinic green */
+    --green-soft: #EEF4E6;
+    --code-bg: #2C2925;
+    --code-ink: #F2E9DD;
+    --code-tok: #E8A96A;
+    --p1: #C7522A;          /* 最優先 */
+    --p2: #C98A2E;          /* 高 */
+    --p3: #8A8378;          /* 中 */
+    --radius: 12px;
+    --maxw: 840px;
+    --mono: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
+    --sans: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #201D1A;
+      --surface: #2A2622;
+      --surface-2: #302A24;
+      --ink: #F0E9E0;
+      --ink-soft: #B3A99C;
+      --line: #3D362F;
+      --accent: #EEA164;
+      --accent-soft: #3A2E22;
+      --green: #9BC776;
+      --green-soft: #29301F;
+      --code-bg: #17150F;
+      --code-ink: #F2E9DD;
+      --p1: #E5794D;
+      --p2: #E0AC5A;
+      --p3: #A79E92;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #FBF7F1; --surface: #FFFFFF; --surface-2: #FBF3EA; --ink: #2B2622;
+    --ink-soft: #6A625A; --line: #EADFD1; --accent: #E0863F; --accent-soft: #FBEEE0;
+    --green: #6FA84B; --green-soft: #EEF4E6; --code-bg: #2C2925; --code-ink: #F2E9DD;
+    --p1: #C7522A; --p2: #C98A2E; --p3: #8A8378;
+  }
+  :root[data-theme="dark"] {
+    --bg: #201D1A; --surface: #2A2622; --surface-2: #302A24; --ink: #F0E9E0;
+    --ink-soft: #B3A99C; --line: #3D362F; --accent: #EEA164; --accent-soft: #3A2E22;
+    --green: #9BC776; --green-soft: #29301F; --code-bg: #17150F; --code-ink: #F2E9DD;
+    --p1: #E5794D; --p2: #E0AC5A; --p3: #A79E92;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--sans); line-height: 1.75;
+    -webkit-font-smoothing: antialiased; font-feature-settings: "palt";
+  }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: clamp(1.25rem, 4vw, 3rem) clamp(1rem, 4vw, 2rem) 4rem; }
+
+  /* Masthead */
+  .mast { border-bottom: 2px solid var(--accent); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: .5em;
+    font-size: .72rem; letter-spacing: .16em; font-weight: 700;
+    color: var(--accent); text-transform: uppercase; margin-bottom: .7rem;
+  }
+  .eyebrow::before { content: "＋"; font-size: 1em; }
+  h1 { font-size: clamp(1.5rem, 4.2vw, 2.15rem); line-height: 1.35; margin: 0 0 .9rem; text-wrap: balance; letter-spacing: .01em; }
+  .meta { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-size: .84rem; color: var(--ink-soft); }
+  .meta a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+  .meta a:hover, .meta a:focus-visible { border-bottom-color: var(--accent); }
+  .meta b { color: var(--ink); font-weight: 600; }
+
+  /* Lead */
+  .lead {
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 1.1rem 1.25rem; margin: 0 0 2.25rem; font-size: .92rem; color: var(--ink-soft);
+  }
+  .lead strong { color: var(--ink); }
+
+  /* Section */
+  section {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    border-left: 4px solid var(--stripe, var(--accent));
+    padding: 1.4rem 1.5rem; margin-bottom: 1.1rem;
+  }
+  section.p1 { --stripe: var(--p1); }
+  section.p2 { --stripe: var(--p2); }
+  section.p3 { --stripe: var(--p3); }
+  section.done { --stripe: var(--green); background: var(--green-soft); }
+
+  .s-head { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; margin-bottom: .35rem; }
+  .num { font-family: var(--mono); font-size: 1rem; font-weight: 700; color: var(--stripe, var(--accent)); font-variant-numeric: tabular-nums; }
+  h2 { font-size: 1.12rem; margin: 0; line-height: 1.4; flex: 1 1 auto; letter-spacing: .01em; }
+  .badge {
+    font-size: .68rem; font-weight: 700; letter-spacing: .08em; padding: .2em .7em;
+    border-radius: 999px; white-space: nowrap; align-self: center;
+  }
+  .badge.p1 { background: var(--p1); color: #fff; }
+  .badge.p2 { background: var(--p2); color: #fff; }
+  .badge.p3 { background: var(--p3); color: #fff; }
+  .badge.done { background: var(--green); color: #fff; }
+  .badge.ghost { background: transparent; color: var(--ink-soft); border: 1px solid var(--line); }
+
+  section > p { margin: .5rem 0 .75rem; font-size: .92rem; }
+  section > p:last-child { margin-bottom: 0; }
+  .note { font-size: .83rem; color: var(--ink-soft); }
+  .note::before { content: "※ "; }
+
+  /* Checklist */
+  ul.check { list-style: none; margin: .6rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .5rem; }
+  ul.check li { position: relative; padding-left: 1.9rem; font-size: .91rem; }
+  ul.check li::before {
+    content: ""; position: absolute; left: 0; top: .28em; width: 1.15rem; height: 1.15rem;
+    border: 1.5px solid var(--accent); border-radius: 4px; background: var(--surface);
+  }
+  section.done ul.check li::before { border-color: var(--green); }
+  ul.check li b { font-weight: 600; }
+
+  /* Code */
+  .codewrap { margin: .85rem 0 .3rem; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+  .codelabel {
+    display: flex; justify-content: space-between; align-items: center;
+    background: var(--surface-2); padding: .45rem .9rem; font-size: .74rem;
+    letter-spacing: .06em; color: var(--ink-soft); font-weight: 700; text-transform: uppercase;
+    border-bottom: 1px solid var(--line);
+  }
+  pre { margin: 0; background: var(--code-bg); color: var(--code-ink); padding: 1rem 1.1rem; overflow-x: auto; }
+  pre code { font-family: var(--mono); font-size: .82rem; line-height: 1.65; white-space: pre; }
+
+  .before-after { display: grid; gap: .6rem; margin: .8rem 0 .3rem; }
+  .ba { border: 1px solid var(--line); border-radius: 8px; padding: .7rem .9rem; font-size: .87rem; }
+  .ba .tag { font-size: .68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; display: block; margin-bottom: .25rem; }
+  .ba.before .tag { color: var(--ink-soft); }
+  .ba.before { background: var(--surface-2); }
+  .ba.after .tag { color: var(--green); }
+  .ba.after { background: var(--green-soft); border-color: color-mix(in srgb, var(--green) 30%, var(--line)); }
+
+  /* Confirm footer */
+  .confirm { border: 1px dashed var(--accent); border-radius: var(--radius); background: var(--accent-soft); padding: 1.3rem 1.5rem; margin-top: 2rem; }
+  .confirm h2 { font-size: 1.05rem; margin-bottom: .5rem; }
+  .confirm ul { margin: .5rem 0 0; padding-left: 1.2rem; font-size: .91rem; }
+  .confirm li { margin-bottom: .35rem; }
+  .confirm li b { color: var(--accent); }
+
+  footer.sig { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: .82rem; color: var(--ink-soft); display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+
+  a.inline { color: var(--accent); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+  a.inline:hover { border-bottom-color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="mast">
+    <span class="eyebrow">SEO 修正指示書</span>
+    <h1>ニノ切山本クリニック ホームページ<br>検索上位化のための修正項目</h1>
+    <div class="meta">
+      <span>対象 <a href="https://ninokiri-yamamoto-clinic.com/">ninokiri-yamamoto-clinic.com</a></span>
+      <span>基盤 <b>WordPress + Yoast SEO</b></span>
+      <span>目的 <b>「豊中市 内科」等ローカル検索の強化</b></span>
+      <span>作成 <b>Leit On 大石</b> / 2026-07-24</span>
+    </div>
+  </header>
+
+  <p class="lead">
+    実装は WordPress 管理画面・Yoast・テーマファイル編集で対応可能です。<strong>①→⑥の順に優先</strong>。①はサイト改修不要（GBP作業）。
+    番号左の色帯が優先度、緑のブロックは<strong>すでに正常な項目</strong>です。
+  </p>
+
+  <section class="p1">
+    <div class="s-head">
+      <span class="num">①</span>
+      <h2>Googleビジネスプロフィール(GBP)整備</h2>
+      <span class="badge p1">最優先・改修不要</span>
+    </div>
+    <p>自社HPで「豊中市 内科」1位はポータル・老舗院が強く構造的に困難。<b>地図枠(MEO)流入</b>の方が現実的かつ集患効果が大きい。</p>
+    <ul class="check">
+      <li>カテゴリを「内科」主軸に設定（副：消化器内科・外科）</li>
+      <li>NAP（名称・住所・電話）を<b>HPと完全一致</b>させる</li>
+      <li>口コミへの返信、写真・投稿の定期更新</li>
+      <li>診療時間・WEB予約リンクを登録</li>
+    </ul>
+  </section>
+
+  <section class="p1">
+    <div class="s-head">
+      <span class="num">②</span>
+      <h2>医療機関スキーマ(JSON-LD)を追加</h2>
+      <span class="badge p1">最優先</span>
+    </div>
+    <p>現状は Yoast 汎用スキーマのみで、医療機関情報が構造化されていない。<code>&lt;head&gt;</code> 内に以下を追加（子テーマ header.php もしくは Yoast Local SEO アドオンで生成）。</p>
+    <p class="note"><b>緯度／経度</b>はGoogleマップで店舗ピン→右クリックで取得。<b>診療時間</b>は実データに差し替え。</p>
+    <div class="codewrap">
+      <div class="codelabel"><span>application/ld+json</span><span>head 内に追加</span></div>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "二ノ切やまもとクリニック",
+  "url": "https://ninokiri-yamamoto-clinic.com/",
+  "telephone": "06-6318-5881",
+  "medicalSpecialty": ["内科","外科","消化器内科","腫瘍内科"],
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "560-0084",
+    "addressRegion": "大阪府",
+    "addressLocality": "豊中市",
+    "streetAddress": "新千里南町2丁目6-18 カーサマリーナモンテカルロ1階"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": "緯度を記入", "longitude": "経度を記入" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Friday"],
+      "opens": "09:00", "closes": "12:30" }
+    /* ↑午後・土曜など実際の診療時間を追記 */
+  ],
+  "image": "https://ninokiri-yamamoto-clinic.com/wp-content/themes/ninokiri-yamamoto-clinic/dist/img/logo.png"
+}
+&lt;/script&gt;</code></pre>
+    </div>
+  </section>
+
+  <section class="p2">
+    <div class="s-head">
+      <span class="num">③</span>
+      <h2>ファーストビューにテキストの見出しを追加</h2>
+      <span class="badge p2">高</span>
+    </div>
+    <p>現状トップのH1はロゴ画像のみで「豊中市」「内科」が見出し・本文に無い。MV内またはMV直下に、画像ではなく<b>テキスト</b>で1行入れる。</p>
+    <div class="codewrap">
+      <div class="codelabel"><span>html</span><span>MV 内 / 直下</span></div>
+<pre><code>&lt;p class="mv-catch"&gt;豊中市新千里南町の内科・消化器内科／桃山台駅 徒歩10分&lt;/p&gt;</code></pre>
+    </div>
+    <p class="note">各セクションのh2「地域に根ざした医療を…」付近に「豊中市で内科をお探しの方へ」等、地域＋診療科を含む導入文を1段落追加。花粉症バナー導線もここで同時に。</p>
+  </section>
+
+  <section class="p2">
+    <div class="s-head">
+      <span class="num">④</span>
+      <h2>meta description をキーワード入りに書き換え</h2>
+      <span class="badge p2">高</span>
+    </div>
+    <p>Yoast → 固定ページ「ホーム」→ スニペット編集 → メタディスクリプション を差し替え。</p>
+    <div class="before-after">
+      <div class="ba before"><span class="tag">現状</span>二ノ切やまもとクリニックではみなさまに寄り添った診療を心がけております</div>
+      <div class="ba after"><span class="tag">変更後</span>豊中市新千里南町の内科・消化器内科なら二ノ切やまもとクリニック。桃山台駅徒歩10分。外科・腫瘍内科・フットケアにも対応。かぜ・生活習慣病・胃腸の不調はご相談ください。</div>
+    </div>
+  </section>
+
+  <section class="p2">
+    <div class="s-head">
+      <span class="num">⑤</span>
+      <h2>名称の表記ゆれを統一</h2>
+      <span class="badge p2">高</span>
+      <span class="badge ghost">要・正式名称の確認</span>
+    </div>
+    <p>「ニノ切」(カタカナ) と「二ノ切」(漢字) が混在（title＝カタカナ／スキーマ・site_name＝漢字）。ローカルSEOは名称の完全一致が重要。</p>
+    <ul class="check">
+      <li>正式表記を確定（看板・保険医療機関名に合わせる）</li>
+      <li>title / meta / スキーマ / GBP / ポータル(ドクターズファイル等) を全て統一</li>
+    </ul>
+  </section>
+
+  <section class="p3">
+    <div class="s-head">
+      <span class="num">⑥</span>
+      <h2>OGPタグの重複を整理</h2>
+      <span class="badge p3">中</span>
+    </div>
+    <p>テーマ側の空OGPタグ（<code>og:title content=""</code> 等）と Yoast 正規タグが二重出力。</p>
+    <ul class="check">
+      <li>テーマの空OGPタグを削除</li>
+      <li><b>og:image</b>（Yoast側）にトップ用画像を設定</li>
+    </ul>
+  </section>
+
+  <section class="done">
+    <div class="s-head">
+      <span class="num">✓</span>
+      <h2>すでに正常な項目（今回は対応不要）</h2>
+      <span class="badge done">正常</span>
+    </div>
+    <ul class="check">
+      <li>canonical / robots(index,follow) / favicon … 設定済み</li>
+      <li>下層ページ（疾患別・症状別・フットケア30P超）… SEO資産として良好</li>
+    </ul>
+  </section>
+
+  <div class="confirm">
+    <h2>大石から先方への確認事項</h2>
+    <p class="note" style="margin-top:0">この2点をもらえれば②⑤を埋め切り、実装依頼メール文面まで整えます。</p>
+    <ul>
+      <li><b>正式名称の表記</b> — 「ニノ切」カタカナ／「二ノ切」漢字、どちらが正式か（看板・保険医療機関名基準）</li>
+      <li><b>診療時間</b> — ②スキーマ・構造化データに反映</li>
+    </ul>
+  </div>
+
+  <footer class="sig">
+    <span>Leit On 大石</span>
+    <span>ニノ切山本クリニック / CLT-004</span>
+  </footer>
+
+</div>
+</body>
+</html>
